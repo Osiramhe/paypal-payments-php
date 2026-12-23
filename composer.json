@@ -1,0 +1,17 @@
+{
+    "name": "osiramhe/paypal-payments-php",
+    "description": "A small PayPal payments service for PHP shops: orders, captures, refunds and verified webhooks.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "autoload": {
+        "psr-4": { "Osiramhe\\PayPal\\": "src/" }
+    },
+    "scripts": {
+        "test": "php tests/run.php"
+    }
+}
