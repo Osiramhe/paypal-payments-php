@@ -1,0 +1,3 @@
+# Only public/ may be served. This keeps .env and var/ private when the
+# whole project sits inside a web root, as it does under XAMPP's htdocs.
+Require all denied
